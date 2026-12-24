@@ -1,35 +1,32 @@
-# 零重力Lab（ZeroG Lab）｜杭州 · 独立后端架构工作室
+# Bo Gao · ZeroG Lab（零重力Lab）
 
-> **10 年资深 Java / Go / Python 全栈后端架构师**｜专注企业级系统烂尾救火、政企信创国产化迁库、以及跨境/电商财务对账纯本地自动化引擎交付。  
-> **交付原则**：不转包 · 先诊断后开发 · 支持脱敏样表免费试跑与纯离线交付 · 严格按阶段透明验收。
-
----
-
-## 🚀 在线可交互演示站（0 登录 · 公网秒开）
-
-| 项目 | 核心场景 | 技术与安全亮点 | 在线体验 |
-| :--- | :--- | :--- | :--- |
-| **业财审计离线驾驶舱 v2.0** | **810 号令跨境涉税差异审计**（Amazon / Temu + 万里汇 + 9810 报关单）× **抖店 × 聚水潭大促跨月退货与达人纯佣核销** | 100% 浏览器本地内存核算、断网可用、响应头硬锁 `connect-src 'none'` 零数据外发；内置真实 `=SUM()` 多 Sheet 审计底稿 `.xlsx` 与金蝶/用友标准凭证 `.csv` 导出；支持拖入自定义 GBK/UTF-8 脱敏表试跑 | 👉 **[点击体验在线驾驶舱](https://zerog-reconcile-demo.netlify.app/)** |
-| **ZeroG Multi-Tenant CRM** | 企业级多租户 SaaS 权限隔离、审批流、全链路审计日志与 AI Copilot 助手 | Spring Boot + MyBatis-Plus 多租户架构、RBAC 精细化拦截与高并发查询优化实景 | 👉 **[点击体验在线演示站](https://zerog-crm-demo.netlify.app/)** |
+**Senior Backend & Full-Stack Architect ｜ AI Code Evaluation & Agent Systems Engineer**  
+Hangzhou, China (UTC+8 · Async Remote) · **9.5+ Years Production Engineering** (`Java 21 / Spring Boot 3.3 · Python / FastAPI · TypeScript / Vue 3 / React 19 · MySQL / OceanBase / Redis / Docker`)
 
 ---
 
-## 🛠️ 核心承接方向（纯远程包干 / 专项排雷）
+## Live Production Case Studies（线上可实测交付案例）
 
-### 1. 若依 / 芋道 / JeecgBoot / 开源 ERP 烂尾救火 & 48h 架构体检
-- **工作流与事务排雷**：Flowable / Warm-Flow 多分支并行网关错乱、`afterCompletion` 连接池污染、历史变量反序列化崩溃、生产 OOM 与慢查询深度调优。
-- **多租户与缓存隔离**：MyBatis-Plus 多租户串库、权限套餐丢失、共用 Redis Pub/Sub 跨项目广播污染、高并发分布式锁与接口压测。
-- **遗留系统接盘**：开源跨境 ERP（如启航等）微服务网关 404 排障、老库整型自增主键迁移与二开交付。
+| System | Live URL | Domain & Engineering Highlights |
+| :--- | :--- | :--- |
+| **企答通 · QiDaTong** | [https://agent.zerogcraft.com](https://agent.zerogcraft.com) | Enterprise knowledge base & WeCom human-handoff console: hybrid citation-backed retrieval, confidence-gated human escalation + group `@mention` callback, scheduled daily Q&A digest archive, sensitive-credential guardrails, and standard **Dify Workflow DSL v0.1.5** YAML export. |
+| **瓴客商机 · LinkCRM** | [https://crm.zerogcraft.com](https://crm.zerogcraft.com) | Multi-tenant B2B CRM & payment collection platform (`Java 21 · Spring Boot 3.3 · Vue 3`): strict tenant isolation, **25-permission RBAC matrix**, full Before/After JSON audit snapshots, SLA ticket tracking, and grounded risk inspection. |
+| **数平对账 · ShuPing** | [https://audit.zerogcraft.com](https://audit.zerogcraft.com) | Multi-ledger financial reconciliation engine across e-commerce (Douyin/Jushuitan), cross-border independent stores (`PayPal / Stripe / Airwallex`), and bank-ERP direct feeds: cross-month holdbacks, duplicate receipt detection, Chinese GAAP-compliant balanced vouchers, and multi-sheet `.xlsx` export with live **`=SUM()`** Excel formulas. |
 
-### 2. 政企信创国产化迁库验收突击
-- **MySQL → 达梦 DM8 / 人大金仓 KingbaseES / PostgreSQL / openGauss** 专项适配：SQL 方言改写、保留字与大小写敏感治理、多 Schema 动态表名隔离、MyBatis/分页函数回归测试。
-
-### 3. 跨境与电商财务对账自动化（纯技术互补 · 绝不碰财税代账）
-- 面向**跨境卖家、电商团队、财税代账所与金蝶/用友 ERP 实施商**：定制纯本地离线数据清洗桥接工具，将多平台多币种结算表、物流/海外仓账单、9810 报关单自动对平并导出金蝶/用友标准导入凭证。
+> *Note for international reviewers*: The three interactive builds above feature Chinese Enterprise UI tailored to domestic/cross-border B2B operations. Sanitized architecture documentation, source-code walkthroughs, and Docker Compose deployment packages are available prior to project kickoff.
 
 ---
 
-## 📬 架构咨询与合作联系
+## Core Engineering Focus
 
-- **联系邮箱**：`gaobogaobo175@gmail.com`（来信请简述报错现场、脱敏表头或项目周期，工作日通常 2 小时内回复）
-- **常驻城市**：中国 · 杭州（支持全国纯远程协作与阶段担保验收）
+- **AI Code Benchmarking & Verification**: Multi-file OSS repository modeling (`Java / Python / TypeScript`), deterministic offline Docker baselines, contract-level `pytest` / `node:test` / `JUnit 5` F2P+P2P verifiers, mutation/anti-hardcode checks, and multi-model difficulty calibration.
+- **Enterprise AI Agents & Grounded RAG**: `Dify` / `LangGraph` workflow orchestration, citation-backed retrieval with confidence-gated refusal/escalation, WeCom / Feishu OpenAPI integration, and batch evaluation pipelines.
+- **High-Concurrency Backend & Financial Ledger Systems**: `100M+ daily PV` / `~30K peak QPS` gateway & orchestration governance, `120+ shard` zero-downtime OceanBase archiving, `T-1` zero-fund-loss bypass reconciliation, and legacy Java / SQL performance recovery.
+
+---
+
+## Collaboration & Contact
+
+- **Delivery Model**: Direct IC (no subcontracting), async remote (evenings/weekends UTC+8 with US/EU overlap), milestone-based delivery with full source code and deployment runbooks.
+- **Pre-Kickoff Verification**: Share sanitized requirements or sample ledgers/specs first to receive an architecture plan, edge-case checklist, and milestone schedule.
+- **Email**: `gaobogaobo175@gmail.com`
