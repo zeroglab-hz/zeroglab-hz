@@ -1,7 +1,7 @@
 # Bo Gao · ZeroG Lab（零重力Lab）
 
 **Senior Backend & Full-Stack Architect ｜ AI Code Evaluation & Agent Systems Engineer**  
-Hangzhou, China (UTC+8 · Async Remote) · **9.5+ Years Production Engineering** (`Java 21 / Spring Boot 3.3 · Python / FastAPI · TypeScript / Vue 3 / React 19 · MySQL / OceanBase / Redis / Docker`)
+Hangzhou, China (UTC+8 · All-Day Responsive Remote) · **9.5+ Years Production Engineering** (`Java 21 / Spring Boot 3.3 · Python / FastAPI · TypeScript / Vue 3 / React 19 · MySQL / OceanBase / Redis / Docker`)
 
 ---
 
@@ -27,6 +27,6 @@ Hangzhou, China (UTC+8 · Async Remote) · **9.5+ Years Production Engineering**
 
 ## Collaboration & Contact
 
-- **Delivery Model**: Direct IC (no subcontracting), async remote (evenings/weekends UTC+8 with US/EU overlap), milestone-based delivery with full source code and deployment runbooks.
+- **Delivery Model**: Direct IC (no subcontracting), all-day responsive remote (UTC+8 with US/EU overlap), milestone-based delivery with full source code and deployment runbooks.
 - **Pre-Kickoff Verification**: Share sanitized requirements or sample ledgers/specs first to receive an architecture plan, edge-case checklist, and milestone schedule.
 - **Email**: `gaobogaobo175@gmail.com`
